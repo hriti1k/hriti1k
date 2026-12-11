@@ -1,16 +1,53 @@
-## Hi there 👋
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:030907,100:10b981&height=220&section=header&text=HRITIK%20KUMAR&fontSize=48&fontColor=ecfdf5&animation=fadeIn" alt="Hritik Kumar" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=34D399&center=true&vCenter=true&width=500&lines=Aspiring+Software+Engineer;Java+%7C+DSA+%7C+Web+Development;Building+HRIVEX+AI;Open+to+Internships" alt="Developer introduction" />
 
-<!--
-**hriti1k/hriti1k** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-064e3b?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/hritik-kumar-02b886454/)
+  [![Email](https://img.shields.io/badge/Email-Contact-064e3b?style=for-the-badge&logo=gmail)](mailto:singhhritik177@gmail.com)
+  ![Visitors](https://komarev.com/ghpvc/?username=hriti1k&color=10b981&style=for-the-badge)
+</div>
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a B.Tech Computer Science and Engineering student at ITS Engineering College (2024–2028), interested in software engineering, web development and AI-powered applications. Currently strengthening my Java, DSA and full-stack development skills. Open to internship opportunities.
+
+## Tech stack
+
+![Skills](https://skillicons.dev/icons?i=java,spring,python,html,css,js,mysql,nodejs,git,github,vscode&theme=dark)
+
+## Featured project — HRIVEX AI
+
+An AI-powered chat application built with a web interface, authentication and AI API integration.
+
+[![Repository](https://img.shields.io/badge/Source_Code-HRIVEX_AI-10b981?style=for-the-badge&logo=github)](https://github.com/hriti1k/hrivex-ai)
+[![Live](https://img.shields.io/badge/Live_Demo-HRIVEX_AI-064e3b?style=for-the-badge)](https://hrivex-ai.vercel.app)
+
+## GitHub activity
+
+<div align="center">
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=hriti1k&show_icons=true&bg_color=030907&title_color=34d399&text_color=ecfdf5&icon_color=10b981&border_color=064e3b" alt="GitHub statistics" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hriti1k&layout=compact&bg_color=030907&title_color=34d399&text_color=ecfdf5&border_color=064e3b" alt="Repository languages" />
+<img src="https://streak-stats.demolab.com?user=hriti1k&background=030907&ring=10B981&fire=34D399&currStreakLabel=34D399&sideLabels=ECFDF5&dates=A7F3D0&currStreakNum=ECFDF5&sideNums=ECFDF5&border=064E3B" alt="Contribution streak" />
+</div>
+
+## 3D contribution calendar
+
+![3D contribution calendar](./profile-3d-contrib/profile-night-green.svg)
+
+## Contribution snake
+
+![Contribution snake](https://raw.githubusercontent.com/hriti1k/hriti1k/output/github-snake.svg)
+
+## GitHub trophies
+
+<div align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=hriti1k&amp;theme=matrix&amp;no-bg=true&amp;no-frame=true&amp;margin-w=8&amp;margin-h=8" alt="GitHub trophies" />
+</div>
+
+## Developer quote
+
+<div align="center">
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=merko" alt="Random developer quote" />
+</div>
+
+<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:030907,100:10b981&height=100&section=footer" alt="" /></div>
