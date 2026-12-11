@@ -64,11 +64,13 @@ An AI-powered chat application built with a web interface, authentication and AI
 
 ![Contribution snake](https://raw.githubusercontent.com/hriti1k/hriti1k/output/github-snake.svg)
 
-## GitHub trophies
+
+## 🏆 GitHub Trophies
 
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=hriti1k&amp;theme=matrix&amp;no-bg=true&amp;no-frame=true&amp;margin-w=8&amp;margin-h=8" alt="GitHub trophies" />
+<img src="https://github-profile-trophy-fork-two.vercel.app/?username=hriti1k&theme=matrix&no-bg=true&no-frame=true&margin-w=8&margin-h=8" alt="GitHub Trophies" />
 </div>
+
 
 ## Developer quote
 
