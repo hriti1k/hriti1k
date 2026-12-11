@@ -66,14 +66,13 @@ An AI-powered chat application built with a web interface, authentication and AI
 
 
 
+
 ## 🏆 Certifications & Achievements
 
-- AWS Academy Graduate — Cloud Foundations
-- Infosys Springboard — Data Structures and Algorithms using Java
-- Infosys Springboard — Python Programming
-- RCPL — Data Structures using C
-- IndiaAI — YUVA AI for All
-- Creator of HRIVEX AI
+<div align="center">
+  <img src="./achievements.svg" width="100%" alt="Animated Achievements" />
+</div>
+
 
 
 
