@@ -15,7 +15,18 @@
 
 ## About me
 
-I'm a B.Tech Computer Science and Engineering student at ITS Engineering College (2024–2028), interested in software engineering, web development and AI-powered applications. Currently strengthening my Java, DSA and full-stack development skills. Open to internship opportunities.
+## 👨‍💻 About Me
+
+I'm Hritik Kumar, a passionate Computer Science and Engineering student at ITS Engineering College, aspiring to become a Software Engineer and Full Stack Developer.
+
+- 🎓 Pursuing B.Tech in Computer Science & Engineering (2024–2028).
+- 💻 Passionate about Software Development, Artificial Intelligence and Web Technologies.
+- 🌱 Currently exploring Java, Spring Boot, DSA and Full Stack Development.
+- 🧠 Interested in Problem Solving, Backend Development and AI Integration.
+- 🤝 Open to collaboration and innovative projects.
+- 🎯 Open to Internship and Software Development Opportunities.
+
+**"Turning ideas into code and code into meaningful solutions."**
 
 ## Tech stack
 
