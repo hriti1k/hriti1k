@@ -65,11 +65,16 @@ An AI-powered chat application built with a web interface, authentication and AI
 ![Contribution snake](https://raw.githubusercontent.com/hriti1k/hriti1k/output/github-snake.svg)
 
 
-## 🏆 GitHub Trophies
 
-<div align="center">
-<img src="https://github-profile-trophy-fork-two.vercel.app/?username=hriti1k&theme=matrix&no-bg=true&no-frame=true&margin-w=8&margin-h=8" alt="GitHub Trophies" />
-</div>
+## 🏆 Certifications & Achievements
+
+- AWS Academy Graduate — Cloud Foundations
+- Infosys Springboard — Data Structures and Algorithms using Java
+- Infosys Springboard — Python Programming
+- RCPL — Data Structures using C
+- IndiaAI — YUVA AI for All
+- Creator of HRIVEX AI
+
 
 
 ## Developer quote
