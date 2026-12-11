@@ -2,17 +2,15 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:030907,100:10b981&height=220&section=header&text=HRITIK%20KUMAR&fontSize=48&fontColor=ecfdf5&animation=fadeIn" alt="Hritik Kumar" />
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=34D399&center=true&vCenter=true&width=500&lines=Aspiring+Software+Engineer;Java+%7C+DSA+%7C+Web+Development;Building+HRIVEX+AI;Open+to+Internships" alt="Developer introduction" />
 
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-064e3b?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/hritik-kumar-02b886454/)
-  [![Email](https://img.shields.io/badge/Email-Contact-064e3b?style=for-the-badge&logo=gmail)](mailto:singhhritik177@gmail.com)
-  
-<a href="https://www.instagram.com/hrit1k/">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-<a href="https://www.facebook.com/ritikraj.raj.568">
-  <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
-</a>
 
-  ![Visitors](https://komarev.com/ghpvc/?username=hriti1k&color=10b981&style=for-the-badge)
+<p align="center">
+<a href="https://www.linkedin.com/in/hritik-kumar-02b886454/"><img src="https://img.shields.io/badge/LinkedIn-064e3b?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:singhhritik177@gmail.com"><img src="https://img.shields.io/badge/Email-064e3b?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://www.instagram.com/hrit1k/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="https://www.facebook.com/ritikraj.raj.568"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
+<img src="https://komarev.com/ghpvc/?username=hriti1k&color=10b981&style=for-the-badge" />
+</p>
+
 </div>
 
 ## About me
