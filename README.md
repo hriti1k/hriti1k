@@ -4,6 +4,14 @@
 
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-064e3b?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/hritik-kumar-02b886454/)
   [![Email](https://img.shields.io/badge/Email-Contact-064e3b?style=for-the-badge&logo=gmail)](mailto:singhhritik177@gmail.com)
+  
+<a href="https://www.instagram.com/hrit1k/">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+<a href="https://www.facebook.com/ritikraj.raj.568">
+  <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
+</a>
+
   ![Visitors](https://komarev.com/ghpvc/?username=hriti1k&color=10b981&style=for-the-badge)
 </div>
 
@@ -13,7 +21,16 @@ I'm a B.Tech Computer Science and Engineering student at ITS Engineering College
 
 ## Tech stack
 
+
 ![Skills](https://skillicons.dev/icons?i=java,spring,python,html,css,js,mysql,nodejs,git,github,vscode&theme=dark)
+
+![DSA](https://img.shields.io/badge/Data_Structures_%26_Algorithms-064e3b?style=for-the-badge)
+![Full Stack](https://img.shields.io/badge/Full_Stack_Development-10b981?style=for-the-badge)
+![REST API](https://img.shields.io/badge/REST_API-064e3b?style=for-the-badge)
+![Supabase](https://img.shields.io/badge/Supabase-064e3b?style=for-the-badge&logo=supabase)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel)
+![AI Integration](https://img.shields.io/badge/AI_Integration-10b981?style=for-the-badge)
+
 
 ## Featured project — HRIVEX AI
 
