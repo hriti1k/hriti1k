@@ -96,22 +96,22 @@ An AI-powered chat application built with a web interface, authentication and AI
 
 ### Technical Certifications & Training
 
-| Certificate | Issuer | Date |
-| --- | --- | --- |
-| Data Structures and Algorithms using Java | Infosys Springboard | Aug 2026 |
-| Data Structures and Algorithms using Python – Part 1 | Infosys Springboard | Aug 2026 |
-| Data Structures and Algorithms using Python – Part 2 | Infosys Springboard | Aug 2026 |
-| DSA with C | RCPL | May 2026 |
-| [Cloud Foundations – Training Badge](https://www.credly.com/go/9zmQpPLQ) | AWS Academy | Oct 2025 |
-| Python Programming Workshop | Softpro India / AKTU | Nov 2025 |
+| Certificate | Issuer | Date | PDF |
+| --- | --- | --- | --- |
+| Data Structures and Algorithms using Java | Infosys Springboard | Aug 2026 | [View Certificate](./certificates/infosys-dsa-java.pdf) |
+| Data Structures and Algorithms using Python – Part 1 | Infosys Springboard | Aug 2026 | [View Certificate](./certificates/infosys-dsa-python-part-1.pdf) |
+| Data Structures and Algorithms using Python – Part 2 | Infosys Springboard | Aug 2026 | [View Certificate](./certificates/infosys-dsa-python-part-2.pdf) |
+| DSA with C | RCPL | May 2026 | [View Certificate](./certificates/rcpl-dsa-c.pdf) |
+| [Cloud Foundations – Training Badge](https://www.credly.com/go/9zmQpPLQ) | AWS Academy | Oct 2025 | [View Certificate](./certificates/aws-cloud-foundations.pdf) |
+| Python Programming Workshop | Softpro India / AKTU | Nov 2025 | [View Certificate](./certificates/softpro-python-workshop.pdf) |
 
 ### Participation & Recognition
 
-| Achievement | Organization | Date |
-| --- | --- | --- |
-| Yuva AI for All | IndiaAI / nasscom FutureSkills Prime | Jun 2026 |
-| TechTrix’26 Participation | ITS Engineering College | Oct 2026 |
-| MY Bharat Registration Recognition | Ministry of Youth Affairs & Sports | — |
+| Achievement | Organization | Date | PDF |
+| --- | --- | --- | --- |
+| Yuva AI for All | IndiaAI / nasscom FutureSkills Prime | Jun 2026 | [View Certificate](./certificates/yuva-ai-for-all.pdf) |
+| TechTrix’26 Participation | ITS Engineering College | Oct 2026 | [View Certificate](./certificates/techtrix-2026.pdf) |
+| MY Bharat Registration Recognition | Ministry of Youth Affairs & Sports | — | [View Certificate](./certificates/my-bharat-registration.pdf) |
 
 ## Open to Internships
 
