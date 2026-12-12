@@ -65,6 +65,10 @@ An AI-powered chat application built with a web interface, authentication and AI
 
 
 
+## Coding Activity
+
+![Coding activity over the last 7 days](./animations/coding-activity.svg)
+
 ## 3D contribution calendar
 
 ![3D contribution calendar](./profile-3d-contrib/profile-night-green.svg)
