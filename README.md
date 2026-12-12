@@ -1,9 +1,10 @@
+
 <div align="center">
   <img width="100%" src="./animations/developer-banner.svg" alt="Hritik Kumar" />
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=34D399&center=true&vCenter=true&width=500&lines=Aspiring+Software+Engineer;Java+%7C+DSA+%7C+Web+Development;Building+HRIVEX+AI;Open+to+Internships" alt="Developer introduction" />
 
-
 <p align="center">
+<a href="https://hritikkumar.site"><img src="https://img.shields.io/badge/Portfolio-10b981?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/hriti1k/"><img src="https://img.shields.io/badge/LinkedIn-064e3b?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:singhhritik177@gmail.com"><img src="https://img.shields.io/badge/Email-064e3b?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://www.instagram.com/hrit1k/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
@@ -12,7 +13,6 @@
 </p>
 
 </div>
-
 
 ## 👨‍💻 About Me
 
@@ -35,7 +35,6 @@ I'm Hritik Kumar, a passionate Computer Science and Engineering student at ITS E
 
 ## Tech stack
 
-
 ![Skills](https://skillicons.dev/icons?i=java,spring,python,html,css,js,mysql,nodejs,git,github,vscode&theme=dark)
 
 ![Technology Universe](./animations/technology-universe.svg)
@@ -49,7 +48,6 @@ I'm Hritik Kumar, a passionate Computer Science and Engineering student at ITS E
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel)
 ![AI Integration](https://img.shields.io/badge/AI_Integration-10b981?style=for-the-badge)
 
-
 ![AI Neural Network](./animations/neural-network.svg)
 
 ## Featured project — HRIVEX AI
@@ -59,7 +57,7 @@ I'm Hritik Kumar, a passionate Computer Science and Engineering student at ITS E
 An AI-powered chat application built with a web interface, authentication and AI API integration.
 
 [![Repository](https://img.shields.io/badge/Source_Code-HRIVEX_AI-10b981?style=for-the-badge&logo=github)](https://github.com/hriti1k/hrivex-ai)
-[![Live](https://img.shields.io/badge/Live_Demo-HRIVEX_AI-064e3b?style=for-the-badge)](https://ai.ai.hritikkumar.site)
+[![Live](https://img.shields.io/badge/Live_Demo-HRIVEX_AI-064e3b?style=for-the-badge)](https://hrivexai.hritikkumar.site)
 
 ## GitHub activity
 
@@ -70,8 +68,6 @@ An AI-powered chat application built with a web interface, authentication and AI
 <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hriti1k&layout=compact&bg_color=030907&title_color=34d399&text_color=ecfdf5&border_color=064e3b" alt="Repository languages" />
 <img src="https://streak-stats.demolab.com?user=hriti1k&background=030907&ring=10B981&fire=34D399&currStreakLabel=34D399&sideLabels=ECFDF5&dates=A7F3D0&currStreakNum=ECFDF5&sideNums=ECFDF5&border=064E3B" alt="Contribution streak" />
 </div>
-
-
 
 ## Coding Activity
 
@@ -85,17 +81,11 @@ An AI-powered chat application built with a web interface, authentication and AI
 
 ![Contribution snake](https://raw.githubusercontent.com/hriti1k/hriti1k/output/github-snake.svg)
 
-
-
-
 ## 🏆 Certifications & Achievements
 
 <div align="center">
   <img src="./achievements.svg" width="100%" alt="Animated Achievements" />
 </div>
-
-
-
 
 ### Technical Certifications & Training
 
@@ -118,7 +108,7 @@ An AI-powered chat application built with a web interface, authentication and AI
 
 ## Open to Internships
 
-[![Open to internships](./animations/internship.svg)](https://www.linkedin.com/in/hritik-kumar-02b886454/)
+[![Open to internships](./animations/internship.svg)](https://www.linkedin.com/in/hriti1k/)
 
 ## Developer quote
 
@@ -126,6 +116,8 @@ An AI-powered chat application built with a web interface, authentication and AI
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=merko" alt="Random developer quote" />
 </div>
 
-<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:030907,100:10b981&height=100&section=footer" alt="" /></div>
+<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:030907,100:10b981&height=100&section=footer" alt="" />
+</div>
 
 ![Animated Code Rain](./animations/code-rain.svg)
