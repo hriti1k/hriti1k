@@ -13,7 +13,6 @@
 
 </div>
 
-## About me
 
 ## 👨‍💻 About Me
 
