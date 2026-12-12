@@ -44,6 +44,8 @@ I'm Hritik Kumar, a passionate Computer Science and Engineering student at ITS E
 ![AI Integration](https://img.shields.io/badge/AI_Integration-10b981?style=for-the-badge)
 
 
+![AI Neural Network](./animations/neural-network.svg)
+
 ## Featured project — HRIVEX AI
 
 ![HRIVEX AI](./animations/hrivex.svg)
@@ -119,3 +121,5 @@ An AI-powered chat application built with a web interface, authentication and AI
 </div>
 
 <div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:030907,100:10b981&height=100&section=footer" alt="" /></div>
+
+![Animated Code Rain](./animations/code-rain.svg)
