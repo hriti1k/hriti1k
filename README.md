@@ -78,14 +78,6 @@ An AI-powered chat application built with a web interface, authentication and AI
   
 </div>
 
-## Weekly Coding Statistics
-
-![Weekly coding statistics](./animations/weekly.svg)
-
-## Programming Language Statistics
-
-![Language statistics](./animations/languages.svg)
-
 ## 3D contribution calendar
 
 ![3D contribution calendar](./profile-3d-contrib/profile-night-green.svg)
