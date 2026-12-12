@@ -14,6 +14,10 @@
 </div>
 
 
+## Developer Identity
+
+![Developer identity](./animations/identity.svg)
+
 ## 👨‍💻 About Me
 
 I'm Hritik Kumar, a passionate Computer Science and Engineering student at ITS Engineering College, aspiring to become a Software Engineer and Full Stack Developer.
@@ -26,6 +30,10 @@ I'm Hritik Kumar, a passionate Computer Science and Engineering student at ITS E
 - 🎯 Open to Internship and Software Development Opportunities.
 
 **"Turning ideas into code and code into meaningful solutions."**
+
+## Developer Journey
+
+![Developer journey](./animations/journey.svg)
 
 ## Tech stack
 
@@ -42,12 +50,16 @@ I'm Hritik Kumar, a passionate Computer Science and Engineering student at ITS E
 
 ## Featured project — HRIVEX AI
 
+![HRIVEX AI](./animations/hrivex.svg)
+
 An AI-powered chat application built with a web interface, authentication and AI API integration.
 
 [![Repository](https://img.shields.io/badge/Source_Code-HRIVEX_AI-10b981?style=for-the-badge&logo=github)](https://github.com/hriti1k/hrivex-ai)
 [![Live](https://img.shields.io/badge/Live_Demo-HRIVEX_AI-064e3b?style=for-the-badge)](https://hrivex-ai.vercel.app)
 
 ## GitHub activity
+
+![3D Contribution Matrix](./animations/matrix.svg)
 
 <div align="center">
 <img width="48%" src="https://github-readme-stats.vercel.app/api?username=hriti1k&show_icons=true&bg_color=030907&title_color=34d399&text_color=ecfdf5&icon_color=10b981&border_color=064e3b" alt="GitHub statistics" />
@@ -65,6 +77,14 @@ An AI-powered chat application built with a web interface, authentication and AI
   </a>
   
 </div>
+
+## Weekly Coding Statistics
+
+![Weekly coding statistics](./animations/weekly.svg)
+
+## Programming Language Statistics
+
+![Language statistics](./animations/languages.svg)
 
 ## 3D contribution calendar
 
@@ -85,6 +105,10 @@ An AI-powered chat application built with a web interface, authentication and AI
 
 
 
+
+## Open to Internships
+
+[![Open to internships](./animations/internship.svg)](https://www.linkedin.com/in/hritik-kumar-02b886454/)
 
 ## Developer quote
 
