@@ -14,10 +14,6 @@
 </div>
 
 
-## Developer Identity
-
-![Developer identity](./animations/identity.svg)
-
 ## 👨‍💻 About Me
 
 I'm Hritik Kumar, a passionate Computer Science and Engineering student at ITS Engineering College, aspiring to become a Software Engineer and Full Stack Developer.
