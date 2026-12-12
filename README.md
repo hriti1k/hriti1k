@@ -56,6 +56,12 @@ An AI-powered chat application built with a web interface, authentication and AI
 <img src="https://streak-stats.demolab.com?user=hriti1k&background=030907&ring=10B981&fire=34D399&currStreakLabel=34D399&sideLabels=ECFDF5&dates=A7F3D0&currStreakNum=ECFDF5&sideNums=ECFDF5&border=064E3B" alt="Contribution streak" />
 </div>
 
+## ⏳ Weekly Coding Activity
+
+<!--START_SECTION:waka-->
+<!--END_SECTION:waka-->
+
+
 ## 3D contribution calendar
 
 ![3D contribution calendar](./profile-3d-contrib/profile-night-green.svg)
