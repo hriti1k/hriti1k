@@ -4,7 +4,7 @@
 
 
 <p align="center">
-<a href="https://www.linkedin.com/in/hritik-kumar-02b886454/"><img src="https://img.shields.io/badge/LinkedIn-064e3b?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/hriti1k/"><img src="https://img.shields.io/badge/LinkedIn-064e3b?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:singhhritik177@gmail.com"><img src="https://img.shields.io/badge/Email-064e3b?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://www.instagram.com/hrit1k/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 <a href="https://www.facebook.com/ritikraj.raj.568"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
