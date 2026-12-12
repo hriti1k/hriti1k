@@ -56,11 +56,16 @@ An AI-powered chat application built with a web interface, authentication and AI
 <img src="https://streak-stats.demolab.com?user=hriti1k&background=030907&ring=10B981&fire=34D399&currStreakLabel=34D399&sideLabels=ECFDF5&dates=A7F3D0&currStreakNum=ECFDF5&sideNums=ECFDF5&border=064E3B" alt="Contribution streak" />
 </div>
 
-## ⏳ Weekly Coding Activity
 
-<!--START_SECTION:waka-->
-<!--END_SECTION:waka-->
 
+## Coding Activity
+
+<div align="center">
+  <a href="https://wakatime.com/@5f940548-d4e2-448b-9bc5-5513f4b50faa">
+    <img src="https://wakatime.com/badge/user/5f940548-d4e2-448b-9bc5-5513f4b50faa.svg" alt="WakaTime Coding Time"/>
+  </a>
+  
+</div>
 
 ## 3D contribution calendar
 
