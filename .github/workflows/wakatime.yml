@@ -1,26 +1,42 @@
-
 name: WakaTime Coding Stats
-
 on:
   schedule:
-    - cron: "0 1 * * *"
+    - cron: "30 1 * * *"
   workflow_dispatch:
-
 permissions:
   contents: write
-
 jobs:
-  update-readme:
+  update:
     runs-on: ubuntu-latest
     steps:
-      - uses: athul/waka-readme@master
-        with:
-          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
-          SHOW_TITLE: true
-          TIME_RANGE: last_7_days
-          SHOW_TIME: true
-          SHOW_TOTAL: true
-          SHOW_MASKED_TIME: true
-          BLOCKS: "░▒▓█"
-          LANG_COUNT: 8
-          COMMIT_MESSAGE: "Update coding statistics"
+      - uses: actions/checkout@v4
+      - name: Generate coding activity
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request, pathlib, math
+          url = "https://wakatime.com/share/@5f940548-d4e2-448b-9bc5-5513f4b50faa/8e3a076e-555d-4049-b935-265e6a2b0402.json"
+          with urllib.request.urlopen(url, timeout=30) as response:
+              payload = json.load(response)
+          rows = payload.get("data")
+          if not isinstance(rows, list) or not rows:
+              raise ValueError("No daily coding data")
+          seconds = []
+          for row in rows:
+              value = row.get("grand_total", {}).get("total_seconds", row.get("total_seconds"))
+              if not isinstance(value, (int, float)) or not math.isfinite(value) or value < 0:
+                  raise ValueError("Unrecognized daily duration")
+              seconds.append(value)
+          total = int(sum(seconds))
+          label = f"{total//3600}h {(total%3600)//60}m" if total >= 3600 else f"{total//60}m {total%60}s"
+          svg = f'<svg xmlns="http://www.w3.org/2000/svg" width="850" height="120" viewBox="0 0 850 120"><rect width="850" height="120" rx="16" fill="#030907" stroke="#10b981"/><text x="425" y="38" text-anchor="middle" fill="#34d399" font-family="Arial" font-size="18">CODING ACTIVITY · LAST 7 DAYS</text><text x="425" y="84" text-anchor="middle" fill="#ecfdf5" font-family="Arial" font-size="32" font-weight="bold">{label}</text></svg>'
+          pathlib.Path("animations/coding-activity.svg").write_text(svg)
+          PY
+      - name: Commit verified activity
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add animations/coding-activity.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Update coding activity"
+            git push
+          fi
