@@ -94,6 +94,25 @@ An AI-powered chat application built with a web interface, authentication and AI
 
 
 
+### Technical Certifications & Training
+
+| Certificate | Issuer | Date |
+| --- | --- | --- |
+| Data Structures and Algorithms using Java | Infosys Springboard | Aug 2026 |
+| Data Structures and Algorithms using Python – Part 1 | Infosys Springboard | Aug 2026 |
+| Data Structures and Algorithms using Python – Part 2 | Infosys Springboard | Aug 2026 |
+| DSA with C | RCPL | May 2026 |
+| [Cloud Foundations – Training Badge](https://www.credly.com/go/9zmQpPLQ) | AWS Academy | Oct 2025 |
+| Python Programming Workshop | Softpro India / AKTU | Nov 2025 |
+
+### Participation & Recognition
+
+| Achievement | Organization | Date |
+| --- | --- | --- |
+| Yuva AI for All | IndiaAI / nasscom FutureSkills Prime | Jun 2026 |
+| TechTrix’26 Participation | ITS Engineering College | Oct 2026 |
+| MY Bharat Registration Recognition | Ministry of Youth Affairs & Sports | — |
+
 ## Open to Internships
 
 [![Open to internships](./animations/internship.svg)](https://www.linkedin.com/in/hritik-kumar-02b886454/)
