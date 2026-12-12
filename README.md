@@ -59,7 +59,7 @@ I'm Hritik Kumar, a passionate Computer Science and Engineering student at ITS E
 An AI-powered chat application built with a web interface, authentication and AI API integration.
 
 [![Repository](https://img.shields.io/badge/Source_Code-HRIVEX_AI-10b981?style=for-the-badge&logo=github)](https://github.com/hriti1k/hrivex-ai)
-[![Live](https://img.shields.io/badge/Live_Demo-HRIVEX_AI-064e3b?style=for-the-badge)](https://hrivex-ai.vercel.app)
+[![Live](https://img.shields.io/badge/Live_Demo-HRIVEX_AI-064e3b?style=for-the-badge)](https://ai.ai.hritikkumar.site)
 
 ## GitHub activity
 
