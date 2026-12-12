@@ -29,7 +29,7 @@ I'm Hritik Kumar, a passionate Computer Science and Engineering student at ITS E
 
 ## Developer Journey
 
-![Developer journey](./animations/journey.svg)
+![Developer journey](./animations/journey-v2.svg)
 
 ## Tech stack
 
