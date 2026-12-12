@@ -36,6 +36,8 @@ I'm Hritik Kumar, a passionate Computer Science and Engineering student at ITS E
 
 ![Skills](https://skillicons.dev/icons?i=java,spring,python,html,css,js,mysql,nodejs,git,github,vscode&theme=dark)
 
+![Technology Universe](./animations/technology-universe.svg)
+
 ![DSA](https://img.shields.io/badge/Data_Structures_%26_Algorithms-064e3b?style=for-the-badge)
 ![Full Stack](https://img.shields.io/badge/Full_Stack_Development-10b981?style=for-the-badge)
 ![REST API](https://img.shields.io/badge/REST_API-064e3b?style=for-the-badge)
