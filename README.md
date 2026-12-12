@@ -65,15 +65,6 @@ An AI-powered chat application built with a web interface, authentication and AI
 
 
 
-## Coding Activity
-
-<div align="center">
-  <a href="https://wakatime.com/@5f940548-d4e2-448b-9bc5-5513f4b50faa">
-    <img src="https://wakatime.com/badge/user/5f940548-d4e2-448b-9bc5-5513f4b50faa.svg?v=2" alt="WakaTime Coding Time"/>
-  </a>
-  
-</div>
-
 ## 3D contribution calendar
 
 ![3D contribution calendar](./profile-3d-contrib/profile-night-green.svg)
