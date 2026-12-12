@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:030907,100:10b981&height=220&section=header&text=HRITIK%20KUMAR&fontSize=48&fontColor=ecfdf5&animation=fadeIn" alt="Hritik Kumar" />
+  <img width="100%" src="./animations/developer-banner.svg" alt="Hritik Kumar" />
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=34D399&center=true&vCenter=true&width=500&lines=Aspiring+Software+Engineer;Java+%7C+DSA+%7C+Web+Development;Building+HRIVEX+AI;Open+to+Internships" alt="Developer introduction" />
 
 
