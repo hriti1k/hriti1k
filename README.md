@@ -16,7 +16,7 @@
 
 ## 👨‍💻 About Me
 
-I'm Hritik Kumar, a passionate Computer Science and Engineering student at ITS Engineering College, aspiring to become a Software Engineer and Full Stack Developer.
+I'm **Hritik Kumar (hriti1k)**, a B.Tech Computer Science and Engineering student at ITS Engineering College and an aspiring Java and Full Stack Developer. Welcome to my GitHub profile, where I share software development projects, programming skills and technical achievements.
 
 - 🎓 Pursuing B.Tech in Computer Science & Engineering (2024–2028).
 - 💻 Passionate about Software Development, Artificial Intelligence and Web Technologies.
