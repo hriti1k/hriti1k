@@ -1,15 +1,15 @@
 
 <div align="center">
   <img width="100%" src="./animations/developer-banner.svg" alt="Hritik Kumar" />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=34D399&center=true&vCenter=true&width=500&lines=Aspiring+Software+Engineer;Java+%7C+DSA+%7C+Web+Development;Building+HRIVEX+AI;Open+to+Internships" alt="Developer introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7dd3fc&center=true&vCenter=true&width=500&lines=Aspiring+Software+Engineer;Java+%7C+DSA+%7C+Web+Development;Building+HRIVEX+AI;Open+to+Internships" alt="Developer introduction" />
 
 <p align="center">
-<a href="https://hritikkumar.site"><img src="https://img.shields.io/badge/Portfolio-10b981?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/hriti1k/"><img src="https://img.shields.io/badge/LinkedIn-064e3b?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:singhhritik177@gmail.com"><img src="https://img.shields.io/badge/Email-064e3b?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://hritikkumar.site"><img src="https://img.shields.io/badge/Portfolio-0E7490?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/hriti1k/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:singhhritik177@gmail.com"><img src="https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://www.instagram.com/hrit1k/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 <a href="https://www.facebook.com/ritikraj.raj.568"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
-<img src="https://komarev.com/ghpvc/?username=hriti1k&color=10b981&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=hriti1k&color=2563eb&style=for-the-badge" />
 </p>
 
 </div>
@@ -37,12 +37,12 @@ I'm Hritik Kumar, a passionate Computer Science and Engineering student at ITS E
 
 ![Developer Cyber City](./animations/developer-city.svg)
 
-![DSA](https://img.shields.io/badge/Data_Structures_%26_Algorithms-064e3b?style=for-the-badge)
-![Full Stack](https://img.shields.io/badge/Full_Stack_Development-10b981?style=for-the-badge)
-![REST API](https://img.shields.io/badge/REST_API-064e3b?style=for-the-badge)
-![Supabase](https://img.shields.io/badge/Supabase-064e3b?style=for-the-badge&logo=supabase)
+![DSA](https://img.shields.io/badge/Data_Structures_%26_Algorithms-334155?style=for-the-badge)
+![Full Stack](https://img.shields.io/badge/Full_Stack_Development-2563EB?style=for-the-badge)
+![REST API](https://img.shields.io/badge/REST_API-334155?style=for-the-badge)
+![Supabase](https://img.shields.io/badge/Supabase-047857?style=for-the-badge&logo=supabase)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel)
-![AI Integration](https://img.shields.io/badge/AI_Integration-10b981?style=for-the-badge)
+![AI Integration](https://img.shields.io/badge/AI_Integration-7C3AED?style=for-the-badge)
 
 ![AI Neural Network](./animations/neural-network.svg)
 
@@ -52,17 +52,17 @@ I'm Hritik Kumar, a passionate Computer Science and Engineering student at ITS E
 
 An AI-powered chat application built with a web interface, authentication and AI API integration.
 
-[![Repository](https://img.shields.io/badge/Source_Code-HRIVEX_AI-10b981?style=for-the-badge&logo=github)](https://github.com/hriti1k/hrivex-ai)
-[![Live](https://img.shields.io/badge/Live_Demo-HRIVEX_AI-064e3b?style=for-the-badge)](https://hrivexai.hritikkumar.site)
+[![Repository](https://img.shields.io/badge/Source_Code-HRIVEX_AI-7C3AED?style=for-the-badge&logo=github)](https://github.com/hriti1k/hrivex-ai)
+[![Live](https://img.shields.io/badge/Live_Demo-HRIVEX_AI-0E7490?style=for-the-badge)](https://hrivexai.hritikkumar.site)
 
 ## GitHub activity
 
 ![3D Contribution Matrix](./animations/matrix.svg)
 
 <div align="center">
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=hriti1k&show_icons=true&bg_color=030907&title_color=34d399&text_color=ecfdf5&icon_color=10b981&border_color=064e3b" alt="GitHub statistics" />
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hriti1k&layout=compact&bg_color=030907&title_color=34d399&text_color=ecfdf5&border_color=064e3b" alt="Repository languages" />
-<img src="https://streak-stats.demolab.com?user=hriti1k&background=030907&ring=10B981&fire=34D399&currStreakLabel=34D399&sideLabels=ECFDF5&dates=A7F3D0&currStreakNum=ECFDF5&sideNums=ECFDF5&border=064E3B" alt="Contribution streak" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=hriti1k&show_icons=true&bg_color=0d1117&title_color=7dd3fc&text_color=e6edf3&icon_color=2563eb&border_color=334155" alt="GitHub statistics" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hriti1k&layout=compact&bg_color=0d1117&title_color=7dd3fc&text_color=e6edf3&border_color=334155" alt="Repository languages" />
+<img src="https://streak-stats.demolab.com?user=hriti1k&background=0d1117&ring=2563eb&fire=a78bfa&currStreakLabel=7dd3fc&sideLabels=e6edf3&dates=cbd5e1&currStreakNum=e6edf3&sideNums=e6edf3&border=334155" alt="Contribution streak" />
 </div>
 
 ## Coding Activity
@@ -71,7 +71,7 @@ An AI-powered chat application built with a web interface, authentication and AI
 
 ## 3D contribution calendar
 
-![3D contribution calendar](./profile-3d-contrib/profile-night-green.svg)
+![3D contribution calendar](./profile-3d-contrib/profile-night-rainbow.svg)
 
 ## Contribution snake
 
@@ -109,11 +109,11 @@ An AI-powered chat application built with a web interface, authentication and AI
 ## Developer quote
 
 <div align="center">
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=merko" alt="Random developer quote" />
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=tokyonight" alt="Random developer quote" />
 </div>
 
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:030907,100:10b981&height=100&section=footer" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:164e63,100:6d28d9&height=100&section=footer" alt="" />
 </div>
 
 ![Animated Code Rain](./animations/code-rain.svg)
