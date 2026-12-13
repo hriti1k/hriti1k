@@ -29,10 +29,6 @@ I'm Hritik Kumar, a passionate Computer Science and Engineering student at ITS E
 
 ![Developer Code Editor](./animations/developer-editor.svg)
 
-## Developer Journey
-
-![Developer journey](./animations/journey-v2.svg)
-
 ## Tech stack
 
 ![Skills](https://skillicons.dev/icons?i=java,spring,python,html,css,js,mysql,nodejs,git,github,vscode&theme=dark)
