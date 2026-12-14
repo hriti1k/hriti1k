@@ -1,6 +1,6 @@
 
 <div align="center">
-  <img width="100%" src="./animations/developer-banner.svg" alt="Hritik Kumar" />
+  <img width="100%" src="./animations/developer-banner.svg" alt="Hritik Kumar (hriti1k) — Java and Full Stack Developer portfolio" />
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7dd3fc&center=true&vCenter=true&width=500&lines=Aspiring+Software+Engineer;Java+%7C+DSA+%7C+Web+Development;Building+HRIVEX+AI;Open+to+Internships" alt="Developer introduction" />
 
 <p align="center">
@@ -13,6 +13,10 @@
 </p>
 
 </div>
+
+# Hritik Kumar | Java & Full Stack Developer
+
+**GitHub:** [hriti1k](https://github.com/hriti1k) · **Portfolio:** [hritikkumar.site](https://hritikkumar.site) · **LinkedIn:** [Hritik Kumar](https://www.linkedin.com/in/hriti1k/)
 
 ## 👨‍💻 About Me
 
@@ -46,14 +50,33 @@ I'm **Hritik Kumar (hriti1k)**, a B.Tech Computer Science and Engineering studen
 
 ![AI Neural Network](./animations/neural-network.svg)
 
-## Featured project — HRIVEX AI
+## Featured software projects
+
+### HRIVEX AI
 
 ![HRIVEX AI](./animations/hrivex.svg)
 
-An AI-powered chat application built with a web interface, authentication and AI API integration.
+An AI-powered conversational web application with authentication and AI API integration, using JavaScript, Node.js and Supabase. Explore the live demo; the source repository is private.
 
 [![Repository](https://img.shields.io/badge/Source_Code-HRIVEX_AI-7C3AED?style=for-the-badge&logo=github)](https://github.com/hriti1k/hrivex-ai)
 [![Live](https://img.shields.io/badge/Live_Demo-HRIVEX_AI-0E7490?style=for-the-badge)](https://hrivexai.hritikkumar.site)
+
+### CampusDesk — Student Management System
+
+A Java and Spring Boot web application for student records, attendance and academic results, backed by PostgreSQL.
+
+[Live Demo](https://campusdesk-oxbe.onrender.com) · [GitHub Repository](https://github.com/hriti1k/student-management-system)
+
+### Academic and practice projects
+
+- [Library Information System](https://github.com/hriti1k/library-information-system) — Python, FastAPI and MySQL.
+- [Detecting Phishing & Cyber Fraud](https://github.com/hriti1k/detecting-phishing-cyber-fraud) — educational cybersecurity and machine learning prototype.
+- [Java DSA Practice](https://github.com/hriti1k/java-dsa-practice) — AI-assisted algorithms practice.
+- [Python Expense Tracker](https://github.com/hriti1k/python-expense-tracker) — AI-assisted Python practice.
+- [SQL Practice](https://github.com/hriti1k/sql-practice) — AI-assisted SQL exercises.
+- [JavaScript Task Tracker](https://github.com/hriti1k/javascript-task-tracker) — AI-assisted web development practice.
+
+Explore all eight projects on my [developer portfolio](https://hritikkumar.site).
 
 ## GitHub activity
 
