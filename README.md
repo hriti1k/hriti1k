@@ -88,10 +88,6 @@ Explore all eight projects on my [developer portfolio](https://hritikkumar.site)
 <img src="https://streak-stats.demolab.com?user=hriti1k&background=0d1117&ring=2563eb&fire=a78bfa&currStreakLabel=7dd3fc&sideLabels=e6edf3&dates=cbd5e1&currStreakNum=e6edf3&sideNums=e6edf3&border=334155" alt="Contribution streak" />
 </div>
 
-## Coding Activity
-
-![Coding activity over the last 7 days](./animations/coding-activity.svg)
-
 ## 3D contribution calendar
 
 ![3D contribution calendar](./profile-3d-contrib/profile-night-rainbow.svg)
