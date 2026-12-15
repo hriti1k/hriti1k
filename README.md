@@ -14,10 +14,6 @@
 
 </div>
 
-# Hritik Kumar | Java & Full Stack Developer
-
-**GitHub:** [hriti1k](https://github.com/hriti1k) · **Portfolio:** [hritikkumar.site](https://hritikkumar.site) · **LinkedIn:** [Hritik Kumar](https://www.linkedin.com/in/hriti1k/)
-
 ## 👨‍💻 About Me
 
 I'm **Hritik Kumar (hriti1k)**, a B.Tech Computer Science and Engineering student at ITS Engineering College and an aspiring Java and Full Stack Developer. Welcome to my GitHub profile, where I share software development projects, programming skills and technical achievements.
