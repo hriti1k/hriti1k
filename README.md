@@ -55,6 +55,8 @@ I'm **Hritik Kumar (hriti1k)**, a B.Tech Computer Science and Engineering studen
 <a href="https://hrivexai.hritikkumar.site">01 · HRIVEX AI ↗</a> &nbsp; · &nbsp;
 <a href="https://campusdesk-oxbe.onrender.com">02 · CAMPUS DESK ↗</a> &nbsp; · &nbsp;
 <a href="https://hritikkumar.site">03 · PORTFOLIO ↗</a>
+<br>
+(Live Demo)
 </p>
 
 ### Academic and practice projects
