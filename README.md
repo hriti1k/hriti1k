@@ -49,20 +49,13 @@ I'm **Hritik Kumar (hriti1k)**, a B.Tech Computer Science and Engineering studen
 
 ## Featured software projects
 
-### HRIVEX AI
+![Holographic Elevator — HRIVEX AI, Campus Desk and Portfolio](./animations/featured-holographic.svg)
 
-![HRIVEX AI](./animations/hrivex.svg)
-
-An AI-powered conversational web application with authentication and AI API integration, using JavaScript, Node.js and Supabase. Explore the live demo; the source repository is private.
-
-[![Repository](https://img.shields.io/badge/Source_Code-HRIVEX_AI-7C3AED?style=for-the-badge&logo=github)](https://github.com/hriti1k/hrivex-ai)
-[![Live](https://img.shields.io/badge/Live_Demo-HRIVEX_AI-0E7490?style=for-the-badge)](https://hrivexai.hritikkumar.site)
-
-### CampusDesk — Student Management System
-
-A Java and Spring Boot web application for student records, attendance and academic results, backed by PostgreSQL.
-
-[Live Demo](https://campusdesk-oxbe.onrender.com) · [GitHub Repository](https://github.com/hriti1k/student-management-system)
+| Project | Live Demo | Source Code |
+| --- | --- | --- |
+| **HRIVEX AI** | [Live Demo](https://hrivexai.hritikkumar.site) | [Source Code (Private)](https://github.com/hriti1k/hrivex-ai) |
+| **Campus Desk** | [Live Demo](https://campusdesk-oxbe.onrender.com) | [Source Code](https://github.com/hriti1k/student-management-system) |
+| **Portfolio** | [Live Demo](https://hritikkumar.site) | Repository link pending verification |
 
 ### Academic and practice projects
 
