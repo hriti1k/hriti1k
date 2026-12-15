@@ -59,14 +59,18 @@ I'm **Hritik Kumar (hriti1k)**, a B.Tech Computer Science and Engineering studen
 
 ### Academic and practice projects
 
-- [Library Information System](https://github.com/hriti1k/library-information-system) — Python, FastAPI and MySQL.
-- [Detecting Phishing & Cyber Fraud](https://github.com/hriti1k/detecting-phishing-cyber-fraud) — educational cybersecurity and machine learning prototype.
-- [Java DSA Practice](https://github.com/hriti1k/java-dsa-practice) — AI-assisted algorithms practice.
-- [Python Expense Tracker](https://github.com/hriti1k/python-expense-tracker) — AI-assisted Python practice.
-- [SQL Practice](https://github.com/hriti1k/sql-practice) — AI-assisted SQL exercises.
-- [JavaScript Task Tracker](https://github.com/hriti1k/javascript-task-tracker) — AI-assisted web development practice.
+![Animated Project Vault](./animations/project-vault.svg)
 
-Explore all eight projects on my [developer portfolio](https://hritikkumar.site).
+<p align="center">Explore all projects on my <a href="https://hritikkumar.site">developer portfolio</a>.</p>
+
+| Project | Repository |
+| --- | --- |
+| **Library Information System** — Python, FastAPI and MySQL. | [View Project](https://github.com/hriti1k/library-information-system) |
+| **Detecting Phishing & Cyber Fraud** — educational cybersecurity and machine learning prototype. | [View Project](https://github.com/hriti1k/detecting-phishing-cyber-fraud) |
+| **Java DSA Practice** — AI-assisted algorithms practice. | [View Project](https://github.com/hriti1k/java-dsa-practice) |
+| **Python Expense Tracker** — AI-assisted Python practice. | [View Project](https://github.com/hriti1k/python-expense-tracker) |
+| **SQL Practice** — AI-assisted SQL exercises. | [View Project](https://github.com/hriti1k/sql-practice) |
+| **JavaScript Task Tracker** — AI-assisted web development practice. | [View Project](https://github.com/hriti1k/javascript-task-tracker) |
 
 ## GitHub activity
 
