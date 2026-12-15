@@ -51,11 +51,11 @@ I'm **Hritik Kumar (hriti1k)**, a B.Tech Computer Science and Engineering studen
 
 ![Holographic Elevator — HRIVEX AI, Campus Desk and Portfolio](./animations/featured-holographic.svg)
 
-| Project | Live Demo | Source Code |
-| --- | --- | --- |
-| **HRIVEX AI** | [Live Demo](https://hrivexai.hritikkumar.site) | [Source Code (Private)](https://github.com/hriti1k/hrivex-ai) |
-| **Campus Desk** | [Live Demo](https://campusdesk-oxbe.onrender.com) | [Source Code](https://github.com/hriti1k/student-management-system) |
-| **Portfolio** | [Live Demo](https://hritikkumar.site) | [Source Code (Private)](https://github.com/hriti1k/hritik-kumar-portfolio) |
+<p align="center">
+<a href="https://hrivexai.hritikkumar.site">01 · HRIVEX AI ↗</a> &nbsp; · &nbsp;
+<a href="https://campusdesk-oxbe.onrender.com">02 · CAMPUS DESK ↗</a> &nbsp; · &nbsp;
+<a href="https://hritikkumar.site">03 · PORTFOLIO ↗</a>
+</p>
 
 ### Academic and practice projects
 
