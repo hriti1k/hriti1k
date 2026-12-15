@@ -1,3 +1,4 @@
+<h1 align="center">Hritik Kumar | GitHub (hriti1k)</h1>
 
 <div align="center">
   <img width="100%" src="./animations/developer-skill-stack.gif" alt="Hritik Kumar (hriti1k) — Java and Full Stack Developer portfolio" />
