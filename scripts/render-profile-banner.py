@@ -71,19 +71,19 @@ rng=random.Random(42)
 delays=[rng.random() for p in pixels]
 frames=[]
 for f in range(72):
-    im=Image.new('RGB',(850,320),(3,5,4));d=ImageDraw.Draw(im)
+    im=Image.new('RGB',(850,320),(5,3,3));d=ImageDraw.Draw(im)
     for j in range(11):
         line=lines[(j+f//4)%len(lines)]
         for col in range(2):
             a=max(0,min(1,(30-f)/14))
             if a and j<=f+2:
-                d.text((18+col*425,12+j*27),line,font=small,fill=(0,int(185*a),int(105*a)))
+                d.text((18+col*425,12+j*27),line,font=small,fill=(int(235*a),int(45*a),int(55*a)))
     for (x,y,w,h,o),delay in zip(pixels,delays):
         a=max(0,min(1,(f-16-delay*20-(8 if w==12 else 0))/9))
-        if a:d.rectangle((x,y,x+w-1,y+h-1),fill=(int(95*a*o**2),int(255*a*o),int(170*a*o)))
+        if a:d.rectangle((x,y,x+w-1,y+h-1),fill=(int(255*a*o),int(100*a*o**2),int(105*a*o**2)))
     if f>=43:
         d.text((300,180),'Aspiring Software Engineer',font=font,fill='#e6edf3')
         d.text((300,207),'Java & Full Stack Developer',font=font,fill='#e6edf3')
-        d.text((300,242),'Greater Noida, India',font=small,fill='#00e58b')
+        d.text((300,242),'Greater Noida, India',font=small,fill='#ff3045')
     frames.append(im)
 frames[0].save('animations/developer-banner.gif',save_all=True,append_images=frames[1:],duration=150,loop=0,optimize=True)
