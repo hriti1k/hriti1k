@@ -5,12 +5,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58a6ff&center=true&vCenter=true&width=500&lines=Aspiring+Software+Engineer;Java+%7C+DSA+%7C+Web+Development;Open+to+Internships" alt="Developer introduction" />
 
 <p align="center">
-<a href="https://hritikkumar.site"><img src="https://img.shields.io/badge/Portfolio-326ba7?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/hriti1k/"><img src="https://img.shields.io/badge/LinkedIn-326ba7?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:singhhritik177@gmail.com"><img src="https://img.shields.io/badge/Email-30363d?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://www.instagram.com/hrit1k/"><img src="https://img.shields.io/badge/Instagram-30363d?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="https://www.facebook.com/ritikraj.raj.568"><img src="https://img.shields.io/badge/Facebook-30363d?style=for-the-badge&logo=facebook&logoColor=white" /></a>
-<img src="https://komarev.com/ghpvc/?username=hriti1k&color=58a6ff&style=for-the-badge" />
+<a href="https://hritikkumar.site">🌐 Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/hriti1k/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:singhhritik177@gmail.com">✉ Email</a>
 </p>
 
 </div>
