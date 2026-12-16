@@ -1,8 +1,5 @@
-<h1 align="center">Hritik Kumar | GitHub (hriti1k)</h1>
-
 <div align="center">
   <img width="100%" src="./animations/simple-profile-hero.svg" alt="Hritik Kumar (hriti1k) — Java and Full Stack Developer portfolio" />
-  <p align="center">Aspiring Software Engineer | Java &amp; Full Stack Development | Open to Internships</p>
 <p align="center">
 <a href="https://hritikkumar.site">🌐 Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/hriti1k/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:singhhritik177@gmail.com">✉ Email</a>
 </p>
