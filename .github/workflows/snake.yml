@@ -12,7 +12,7 @@ jobs:
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
-          outputs: dist/github-snake.svg?color_snake=%238bc9ff&color_dots=%23181f27,%231b3953,%23265b89,%233b85cb,%2363b5ff
+          outputs: dist/github-snake.svg?color_snake=%23a9d8ff&color_dots=%23252b33,%23193d60,%23285e91,%23438bce,%2379b8ff
       - name: Refine snake spacing and progress bar
         run: |
           python3 - <<'PY'
