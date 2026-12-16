@@ -2,7 +2,7 @@
 
 <div align="center">
   <img width="100%" src="./animations/developer-skill-stack.gif" alt="Hritik Kumar (hriti1k) — Java and Full Stack Developer portfolio" />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7dd3fc&center=true&vCenter=true&width=500&lines=Aspiring+Software+Engineer;Java+%7C+DSA+%7C+Web+Development;Building+HRIVEX+AI;Open+to+Internships" alt="Developer introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7dd3fc&center=true&vCenter=true&width=500&lines=Aspiring+Software+Engineer;Java+%7C+DSA+%7C+Web+Development;Open+to+Internships" alt="Developer introduction" />
 
 <p align="center">
 <a href="https://hritikkumar.site"><img src="https://img.shields.io/badge/Portfolio-0E7490?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
