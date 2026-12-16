@@ -86,11 +86,11 @@ Practice implementations of data structures, algorithms and programming solution
 ## GitHub Activity
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=hriti1k&amp;show_icons=false&amp;hide_rank=true&amp;hide=contribs&amp;custom_title=GitHub%20Stats&amp;card_width=400&amp;bg_color=101419&amp;title_color=58a6ff&amp;text_color=eef3fb&amp;icon_color=58a6ff&amp;border_color=30363d&amp;border_radius=8" alt="GitHub Stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hriti1k&amp;layout=compact&amp;langs_count=5&amp;card_width=400&amp;custom_title=Most%20Used%20Languages&amp;bg_color=101419&amp;title_color=58a6ff&amp;text_color=eef3fb&amp;border_color=30363d&amp;border_radius=8" alt="Most Used Languages" />
+  <img align="top" width="49%" src="https://github-readme-stats.vercel.app/api?username=hriti1k&amp;show_icons=true&amp;hide_rank=true&amp;hide=contribs&amp;line_height=24&amp;custom_title=GitHub%20Stats&amp;card_width=400&amp;bg_color=13171d&amp;title_color=58a6ff&amp;text_color=eef3fb&amp;icon_color=9198a1&amp;border_color=30363d&amp;border_radius=8" alt="GitHub Stats" />
+  <img align="top" width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hriti1k&amp;layout=compact&amp;langs_count=5&amp;card_width=400&amp;custom_title=Most%20Used%20Languages&amp;bg_color=13171d&amp;title_color=58a6ff&amp;text_color=eef3fb&amp;border_color=30363d&amp;border_radius=8" alt="Most Used Languages" />
 </p>
 <p align="center">
-  <img width="99%" src="https://streak-stats.demolab.com?user=hriti1k&amp;background=101419&amp;border=30363d&amp;border_radius=8&amp;ring=58a6ff&amp;fire=58a6ff&amp;stroke=30363d&amp;currStreakLabel=949ca4&amp;sideLabels=949ca4&amp;dates=949ca4&amp;currStreakNum=58a6ff&amp;sideNums=eef3fb&amp;card_width=820&amp;card_height=130&amp;hide_current_streak=false" alt="Total contributions, current streak and longest streak" />
+  <img width="99%" src="https://streak-stats.demolab.com?user=hriti1k&amp;background=13171d&amp;border=30363d&amp;border_radius=8&amp;ring=58a6ff&amp;fire=58a6ff&amp;stroke=30363d&amp;currStreakLabel=c9d1d9&amp;sideLabels=c9d1d9&amp;dates=949ca4&amp;currStreakNum=58a6ff&amp;sideNums=eef3fb&amp;card_width=820&amp;card_height=120&amp;hide_current_streak=false" alt="Total contributions, current streak and longest streak" />
 </p>
 
 ## Contribution Snake
