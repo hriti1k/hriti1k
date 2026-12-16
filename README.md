@@ -23,29 +23,15 @@ I am passionate about building practical software solutions, solving complex pro
 
 ## Technical Skills
 
-**Languages**
-
-`Java`  `Python`  `JavaScript`
-
-**Frontend**
-
-`HTML`  `CSS`  `React`
-
-**Backend**
-
-`Spring Boot`  `Node.js`  `REST API`
-
-**Database**
-
-`SQL`  `MySQL`  `Supabase`
-
-**Tools**
-
-`Git`  `GitHub`  `VS Code`  `Vercel`
-
-**Core Concepts**
-
-`DSA`  `OOP`  `DBMS`  `Full Stack`  `AI Integration`
+| Category | Skills |
+| --- | --- |
+| **Programming Languages** | `Java` `Python` `JavaScript` |
+| **Frontend Development** | `HTML` `CSS` `React` |
+| **Backend Development** | `Spring Boot` `Node.js` `REST API` |
+| **Databases & Platforms** | `SQL` `MySQL` `Supabase` |
+| **Developer Tools** | `Git` `GitHub` `VS Code` `Vercel` |
+| **Core Concepts** | `DSA` `OOP` `DBMS` |
+| **Additional Skills** | `Full Stack` `AI Integration` |
 
 ## Featured Projects
 
