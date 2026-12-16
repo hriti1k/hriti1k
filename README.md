@@ -17,16 +17,18 @@
 
 ## 👨‍💻 About Me
 
-I'm **Hritik Kumar (hriti1k)**, a B.Tech Computer Science and Engineering student at ITS Engineering College and an aspiring Java and Full Stack Developer. Welcome to my GitHub profile, where I share software development projects, programming skills and technical achievements.
+I'm **Hritik Kumar (hriti1k)**, a B.Tech Computer Science and Engineering student at ITS Engineering College and an aspiring Software Engineer with a strong interest in Java and Full Stack Development.
 
-- 🎓 Pursuing B.Tech in Computer Science & Engineering (2024–2028).
-- 💻 Passionate about Software Development, Artificial Intelligence and Web Technologies.
-- 🌱 Currently exploring Java, Spring Boot, DSA and Full Stack Development.
-- 🧠 Interested in Problem Solving, Backend Development and AI Integration.
-- 🤝 Open to collaboration and innovative projects.
-- 🎯 Open to Internship and Software Development Opportunities.
+I am passionate about building practical software solutions, solving complex problems, and exploring emerging technologies. My GitHub reflects my technical skills, personal projects, and continuous learning journey.
 
-**"Turning ideas into code and code into meaningful solutions."**
+- **Education:** B.Tech in Computer Science & Engineering (2024–2028).
+- **Technical Focus:** Java, Spring Boot, Data Structures & Algorithms, and Full Stack Development.
+- **Areas of Interest:** Software Engineering, Backend Development, Artificial Intelligence, and Web Technologies.
+- **Currently Learning:** Advanced Java, scalable application development, and AI integration.
+- **Career Objective:** To grow as a skilled Software Engineer and contribute to meaningful, real-world projects.
+- **Open to:** Internships, Software Development Opportunities, Professional Networking, and Collaborations.
+
+**"Building with purpose, learning continuously, and turning ideas into impactful solutions."**
 
 ## Technical Skills
 
