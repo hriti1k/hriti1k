@@ -65,17 +65,17 @@ Practice implementations of data structures, algorithms and programming solution
 </tr>
 </table>
 
-### Academic and practice projects
+### Academic & Practice Projects
 
-<p align="center">Explore all projects on my <a href="https://hritikkumar.site">developer portfolio</a>.</p>
+| Project | Technology / Focus | Repository |
+| --- | --- | --- |
+| **Library Information System** | Python, FastAPI, MySQL | [View](https://github.com/hriti1k/library-information-system) |
+| **Detecting Phishing & Cyber Fraud** | Cybersecurity, ML (educational prototype) | [View](https://github.com/hriti1k/detecting-phishing-cyber-fraud) |
+| **Python Expense Tracker** | AI-assisted Python practice | [View](https://github.com/hriti1k/python-expense-tracker) |
+| **SQL Practice** | AI-assisted SQL exercises | [View](https://github.com/hriti1k/sql-practice) |
+| **JavaScript Task Tracker** | AI-assisted web development practice | [View](https://github.com/hriti1k/javascript-task-tracker) |
 
-| Project | Repository |
-| --- | --- |
-| **Library Information System** — Python, FastAPI and MySQL. | [View Project](https://github.com/hriti1k/library-information-system) |
-| **Detecting Phishing & Cyber Fraud** — educational cybersecurity and machine learning prototype. | [View Project](https://github.com/hriti1k/detecting-phishing-cyber-fraud) |
-| **Python Expense Tracker** — AI-assisted Python practice. | [View Project](https://github.com/hriti1k/python-expense-tracker) |
-| **SQL Practice** — AI-assisted SQL exercises. | [View Project](https://github.com/hriti1k/sql-practice) |
-| **JavaScript Task Tracker** — AI-assisted web development practice. | [View Project](https://github.com/hriti1k/javascript-task-tracker) |
+<p align="center"><a href="https://hritikkumar.site">Explore all projects on my portfolio</a></p>
 
 ## Currently Learning
 
