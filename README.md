@@ -79,9 +79,10 @@ Practice implementations of data structures, algorithms and programming solution
 
 ## Currently Learning
 
-- Advanced Java & Spring Boot
-- Data Structures & Algorithms
-- Full Stack Application Development
+- **Backend Development:** Advanced Java & Spring Boot
+- **Problem Solving:** Data Structures & Algorithms
+- **Full Stack Development:** REST APIs & Database Integration
+- **Software Engineering:** Clean Code & Application Architecture
 
 ## GitHub Activity
 
