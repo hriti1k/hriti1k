@@ -28,30 +28,69 @@ I'm **Hritik Kumar (hriti1k)**, a B.Tech Computer Science and Engineering studen
 
 **"Turning ideas into code and code into meaningful solutions."**
 
-## Tech stack
+## Technical Skills
 
-![Skills](https://skillicons.dev/icons?i=java,spring,python,html,css,js,mysql,nodejs,git,github,vscode&theme=dark)
+**Languages**
 
-![Technology Universe](./animations/technology-universe.svg)
+`Java`  `Python`  `JavaScript`
 
-![DSA](https://img.shields.io/badge/Data_Structures_%26_Algorithms-334155?style=for-the-badge)
-![Full Stack](https://img.shields.io/badge/Full_Stack_Development-2563EB?style=for-the-badge)
-![REST API](https://img.shields.io/badge/REST_API-334155?style=for-the-badge)
-![Supabase](https://img.shields.io/badge/Supabase-047857?style=for-the-badge&logo=supabase)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel)
-![AI Integration](https://img.shields.io/badge/AI_Integration-7C3AED?style=for-the-badge)
+**Frontend**
 
-## Featured software projects
+`HTML`  `CSS`  `React`
 
-![Holographic Elevator — HRIVEX AI, Campus Desk and Portfolio](./animations/featured-holographic.svg)
+**Backend**
 
-<p align="center">
-<a href="https://hrivexai.hritikkumar.site">01 · HRIVEX AI ↗</a> &nbsp; · &nbsp;
-<a href="https://campusdesk-oxbe.onrender.com">02 · CAMPUS DESK ↗</a> &nbsp; · &nbsp;
-<a href="https://hritikkumar.site">03 · PORTFOLIO ↗</a>
-<br>
-(Live Demo)
-</p>
+`Spring Boot`  `Node.js`  `REST API`
+
+**Database**
+
+`SQL`  `MySQL`  `Supabase`
+
+**Tools**
+
+`Git`  `GitHub`  `VS Code`  `Vercel`
+
+**Core Concepts**
+
+`DSA`  `OOP`  `DBMS`  `Full Stack`  `AI Integration`
+
+## Featured Projects
+
+<table width="100%">
+<tr><td>
+<strong>HRIVEX AI</strong><br>
+An AI-powered conversational web application with cloud API integration.<br>
+<sub>JavaScript · AI APIs · Web Development</sub><br>
+<a href="https://hrivexai.hritikkumar.site">Live Demo</a>
+</td></tr>
+</table>
+
+<table width="100%">
+<tr><td>
+<strong>Campus Desk</strong><br>
+A full-stack application for managing academic and campus activities.<br>
+<sub>Full Stack · Authentication · Database</sub><br>
+<a href="https://campusdesk-oxbe.onrender.com">Live Demo</a> &nbsp;·&nbsp; <a href="https://github.com/hriti1k/campusdesk">Repository</a>
+</td></tr>
+</table>
+
+<table width="100%">
+<tr><td>
+<strong>Developer Portfolio</strong><br>
+A responsive personal website showcasing projects, skills and achievements.<br>
+<sub>React · JavaScript · CSS</sub><br>
+<a href="https://hritikkumar.site">Live Demo</a>
+</td></tr>
+</table>
+
+<table width="100%">
+<tr><td>
+<strong>Java &amp; DSA Practice</strong><br>
+Practice implementations of data structures, algorithms and programming solutions.<br>
+<sub>Java · DSA · Problem Solving</sub><br>
+<a href="https://github.com/hriti1k/java-dsa-practice">Repository</a>
+</td></tr>
+</table>
 
 ### Academic and practice projects
 
@@ -67,6 +106,12 @@ I'm **Hritik Kumar (hriti1k)**, a B.Tech Computer Science and Engineering studen
 | **Python Expense Tracker** — AI-assisted Python practice. | [View Project](https://github.com/hriti1k/python-expense-tracker) |
 | **SQL Practice** — AI-assisted SQL exercises. | [View Project](https://github.com/hriti1k/sql-practice) |
 | **JavaScript Task Tracker** — AI-assisted web development practice. | [View Project](https://github.com/hriti1k/javascript-task-tracker) |
+
+## Currently Learning
+
+- Advanced Java & Spring Boot
+- Data Structures & Algorithms
+- Full Stack Application Development
 
 ## GitHub activity
 
