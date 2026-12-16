@@ -2,15 +2,15 @@
 
 <div align="center">
   <img width="100%" src="./animations/simple-profile-hero.svg" alt="Hritik Kumar (hriti1k) — Java and Full Stack Developer portfolio" />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7dd3fc&center=true&vCenter=true&width=500&lines=Aspiring+Software+Engineer;Java+%7C+DSA+%7C+Web+Development;Open+to+Internships" alt="Developer introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58a6ff&center=true&vCenter=true&width=500&lines=Aspiring+Software+Engineer;Java+%7C+DSA+%7C+Web+Development;Open+to+Internships" alt="Developer introduction" />
 
 <p align="center">
-<a href="https://hritikkumar.site"><img src="https://img.shields.io/badge/Portfolio-0E7490?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/hriti1k/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:singhhritik177@gmail.com"><img src="https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://www.instagram.com/hrit1k/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="https://www.facebook.com/ritikraj.raj.568"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
-<img src="https://komarev.com/ghpvc/?username=hriti1k&color=2563eb&style=for-the-badge" />
+<a href="https://hritikkumar.site"><img src="https://img.shields.io/badge/Portfolio-326ba7?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/hriti1k/"><img src="https://img.shields.io/badge/LinkedIn-326ba7?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:singhhritik177@gmail.com"><img src="https://img.shields.io/badge/Email-30363d?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://www.instagram.com/hrit1k/"><img src="https://img.shields.io/badge/Instagram-30363d?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="https://www.facebook.com/ritikraj.raj.568"><img src="https://img.shields.io/badge/Facebook-30363d?style=for-the-badge&logo=facebook&logoColor=white" /></a>
+<img src="https://komarev.com/ghpvc/?username=hriti1k&color=58a6ff&style=for-the-badge" />
 </p>
 
 </div>
@@ -120,9 +120,9 @@ Practice implementations of data structures, algorithms and programming solution
 ![3D Contribution Matrix](./animations/matrix.svg)
 
 <div align="center">
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=hriti1k&show_icons=true&bg_color=0d1117&title_color=7dd3fc&text_color=e6edf3&icon_color=2563eb&border_color=334155" alt="GitHub statistics" />
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hriti1k&layout=compact&bg_color=0d1117&title_color=7dd3fc&text_color=e6edf3&border_color=334155" alt="Repository languages" />
-<img src="https://streak-stats.demolab.com?user=hriti1k&background=0d1117&ring=2563eb&fire=a78bfa&currStreakLabel=7dd3fc&sideLabels=e6edf3&dates=cbd5e1&currStreakNum=e6edf3&sideNums=e6edf3&border=334155" alt="Contribution streak" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=hriti1k&show_icons=true&bg_color=101419&title_color=58a6ff&text_color=eef3fb&icon_color=58a6ff&border_color=30363d" alt="GitHub statistics" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hriti1k&layout=compact&bg_color=101419&title_color=58a6ff&text_color=eef3fb&border_color=30363d" alt="Repository languages" />
+<img src="https://streak-stats.demolab.com?user=hriti1k&background=101419&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=eef3fb&dates=949ca4&currStreakNum=eef3fb&sideNums=eef3fb&border=30363d" alt="Contribution streak" />
 </div>
 
 ## Contribution snake
@@ -157,10 +157,10 @@ Practice implementations of data structures, algorithms and programming solution
 ## Developer quote
 
 <div align="center">
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=tokyonight" alt="Random developer quote" />
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=dark" alt="Random developer quote" />
 </div>
 
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:164e63,100:6d28d9&height=100&section=footer" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:101419,50:30363d,100:326ba7&height=100&section=footer" alt="" />
 </div>
 
