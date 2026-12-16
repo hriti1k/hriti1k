@@ -115,15 +115,15 @@ Practice implementations of data structures, algorithms and programming solution
 - Data Structures & Algorithms
 - Full Stack Application Development
 
-## GitHub activity
+## GitHub Activity
 
-![3D Contribution Matrix](./animations/matrix.svg)
-
-<div align="center">
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=hriti1k&show_icons=true&bg_color=101419&title_color=58a6ff&text_color=eef3fb&icon_color=58a6ff&border_color=30363d" alt="GitHub statistics" />
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hriti1k&layout=compact&bg_color=101419&title_color=58a6ff&text_color=eef3fb&border_color=30363d" alt="Repository languages" />
-<img src="https://streak-stats.demolab.com?user=hriti1k&background=101419&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=eef3fb&dates=949ca4&currStreakNum=eef3fb&sideNums=eef3fb&border=30363d" alt="Contribution streak" />
-</div>
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=hriti1k&amp;show_icons=false&amp;hide_rank=true&amp;hide=contribs&amp;custom_title=GitHub%20Stats&amp;card_width=400&amp;bg_color=101419&amp;title_color=58a6ff&amp;text_color=eef3fb&amp;icon_color=58a6ff&amp;border_color=30363d&amp;border_radius=8" alt="GitHub Stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hriti1k&amp;layout=compact&amp;langs_count=5&amp;card_width=400&amp;custom_title=Most%20Used%20Languages&amp;bg_color=101419&amp;title_color=58a6ff&amp;text_color=eef3fb&amp;border_color=30363d&amp;border_radius=8" alt="Most Used Languages" />
+</p>
+<p align="center">
+  <img width="99%" src="https://streak-stats.demolab.com?user=hriti1k&amp;background=101419&amp;border=30363d&amp;border_radius=8&amp;ring=58a6ff&amp;fire=58a6ff&amp;stroke=30363d&amp;currStreakLabel=949ca4&amp;sideLabels=949ca4&amp;dates=949ca4&amp;currStreakNum=58a6ff&amp;sideNums=eef3fb&amp;card_width=820&amp;card_height=130&amp;hide_current_streak=false" alt="Total contributions, current streak and longest streak" />
+</p>
 
 ## Contribution snake
 
