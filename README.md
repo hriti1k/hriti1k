@@ -97,7 +97,7 @@ Practice implementations of data structures, algorithms and programming solution
 
 ![Contribution snake](https://raw.githubusercontent.com/hriti1k/hriti1k/output/github-snake.svg)
 
-## 🏆 Certifications & Achievements
+## Certifications & Achievements
 
 ### Technical Certifications & Training
 
@@ -107,14 +107,13 @@ Practice implementations of data structures, algorithms and programming solution
 | Data Structures and Algorithms using Python – Part 1 | Infosys Springboard | Aug 2026 | [View Certificate](./certificates/infosys-dsa-python-part-1.pdf) |
 | Data Structures and Algorithms using Python – Part 2 | Infosys Springboard | Aug 2026 | [View Certificate](./certificates/infosys-dsa-python-part-2.pdf) |
 | DSA with C | RCPL | May 2026 | [View Certificate](./certificates/rcpl-dsa-c.pdf) |
-| [Cloud Foundations – Training Badge](https://www.credly.com/go/9zmQpPLQ) | AWS Academy | Oct 2025 | [View Certificate](./certificates/aws-cloud-foundations.pdf) |
 | Python Programming Workshop | Softpro India / AKTU | Nov 2025 | [View Certificate](./certificates/softpro-python-workshop.pdf) |
+| [Cloud Foundations – Training Badge](https://www.credly.com/go/9zmQpPLQ) | AWS Academy | Oct 2025 | [View Certificate](./certificates/aws-cloud-foundations.pdf) |
 
 ### Participation & Recognition
 
 | Achievement | Organization | Date | PDF |
 | --- | --- | --- | --- |
-| Yuva AI for All | IndiaAI / nasscom FutureSkills Prime | Jun 2026 | [View Certificate](./certificates/yuva-ai-for-all.pdf) |
 | TechTrix’26 Participation | ITS Engineering College | Oct 2026 | [View Certificate](./certificates/techtrix-2026.pdf) |
-| MY Bharat Registration Recognition | Ministry of Youth Affairs & Sports | — | [View Certificate](./certificates/my-bharat-registration.pdf) |
+| Yuva AI for All | IndiaAI / nasscom FutureSkills Prime | Jun 2026 | [View Certificate](./certificates/yuva-ai-for-all.pdf) |
 
