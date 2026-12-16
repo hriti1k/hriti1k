@@ -93,9 +93,11 @@ Practice implementations of data structures, algorithms and programming solution
   <img width="99%" src="https://streak-stats.demolab.com?user=hriti1k&amp;background=101419&amp;border=30363d&amp;border_radius=8&amp;ring=58a6ff&amp;fire=58a6ff&amp;stroke=30363d&amp;currStreakLabel=949ca4&amp;sideLabels=949ca4&amp;dates=949ca4&amp;currStreakNum=58a6ff&amp;sideNums=eef3fb&amp;card_width=820&amp;card_height=130&amp;hide_current_streak=false" alt="Total contributions, current streak and longest streak" />
 </p>
 
-## Contribution snake
+## Contribution Snake
 
-![Contribution snake](https://raw.githubusercontent.com/hriti1k/hriti1k/output/github-snake.svg)
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/hriti1k/hriti1k/output/github-snake.svg" alt="Animated GitHub contribution snake" />
+</p>
 
 ## Certifications & Achievements
 
