@@ -13,6 +13,22 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: dist/github-snake.svg?color_snake=%238bc9ff&color_dots=%23181f27,%231b3953,%23265b89,%233b85cb,%2363b5ff
+      - name: Refine snake spacing and progress bar
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          path = Path("dist/github-snake.svg")
+          svg = path.read_text(encoding="utf-8")
+          # Keep the generated contribution cells and animation path unchanged.
+          match = re.search(r'<svg\b[^>]*viewBox="(-?\d+) (-?\d+) (\d+) (\d+)"[^>]*>', svg)
+          if match and match.group(2) == "-32" and match.group(4) == "192":
+              root = match.group(0)
+              new_root = root.replace(' -32 ', ' -20 ', 1).replace(' 192"', ' 160"', 1).replace('height="192"', 'height="160"', 1)
+              svg = svg.replace(root, new_root, 1)
+              svg = re.sub(r'<rect class="u u\d+"[^>]*>', lambda m: m.group(0).replace('height="12"', 'height="6"').replace('y="144"', 'y="128"'), svg)
+              path.write_text(svg, encoding="utf-8")
+          PY
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
