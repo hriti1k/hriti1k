@@ -28,15 +28,11 @@ I'm **Hritik Kumar (hriti1k)**, a B.Tech Computer Science and Engineering studen
 
 **"Turning ideas into code and code into meaningful solutions."**
 
-![Developer Code Editor](./animations/developer-editor.svg)
-
 ## Tech stack
 
 ![Skills](https://skillicons.dev/icons?i=java,spring,python,html,css,js,mysql,nodejs,git,github,vscode&theme=dark)
 
 ![Technology Universe](./animations/technology-universe.svg)
-
-![Developer Cyber City](./animations/developer-city.svg)
 
 ![DSA](https://img.shields.io/badge/Data_Structures_%26_Algorithms-334155?style=for-the-badge)
 ![Full Stack](https://img.shields.io/badge/Full_Stack_Development-2563EB?style=for-the-badge)
@@ -44,8 +40,6 @@ I'm **Hritik Kumar (hriti1k)**, a B.Tech Computer Science and Engineering studen
 ![Supabase](https://img.shields.io/badge/Supabase-047857?style=for-the-badge&logo=supabase)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel)
 ![AI Integration](https://img.shields.io/badge/AI_Integration-7C3AED?style=for-the-badge)
-
-![AI Neural Network](./animations/neural-network.svg)
 
 ## Featured software projects
 
@@ -84,10 +78,6 @@ I'm **Hritik Kumar (hriti1k)**, a B.Tech Computer Science and Engineering studen
 <img src="https://streak-stats.demolab.com?user=hriti1k&background=0d1117&ring=2563eb&fire=a78bfa&currStreakLabel=7dd3fc&sideLabels=e6edf3&dates=cbd5e1&currStreakNum=e6edf3&sideNums=e6edf3&border=334155" alt="Contribution streak" />
 </div>
 
-## 3D contribution calendar
-
-![3D contribution calendar](./profile-3d-contrib/profile-night-rainbow.svg)
-
 ## Contribution snake
 
 ![Contribution snake](https://raw.githubusercontent.com/hriti1k/hriti1k/output/github-snake.svg)
@@ -117,10 +107,6 @@ I'm **Hritik Kumar (hriti1k)**, a B.Tech Computer Science and Engineering studen
 | TechTrix’26 Participation | ITS Engineering College | Oct 2026 | [View Certificate](./certificates/techtrix-2026.pdf) |
 | MY Bharat Registration Recognition | Ministry of Youth Affairs & Sports | — | [View Certificate](./certificates/my-bharat-registration.pdf) |
 
-## Open to Internships
-
-[![Open to internships](./animations/internship.svg)](https://www.linkedin.com/in/hriti1k/)
-
 ## Developer quote
 
 <div align="center">
@@ -131,4 +117,3 @@ I'm **Hritik Kumar (hriti1k)**, a B.Tech Computer Science and Engineering studen
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:164e63,100:6d28d9&height=100&section=footer" alt="" />
 </div>
 
-![Animated Code Rain](./animations/code-rain.svg)
