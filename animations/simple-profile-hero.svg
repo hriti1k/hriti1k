@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-labelledby="title desc">
 <title id="title">Hritik Kumar</title>
 <desc id="desc">Aspiring Software Engineer, Java and Full Stack Developer, Greater Noida, India, open to internships.</desc>
-<rect width="900" height="270" rx="10" fill="#101419"/>
+<rect width="900" height="220" rx="10" fill="#101419"/>
 <g text-anchor="middle">
-<text x="450" y="79" fill="#eef3fb" font-family="Georgia, 'Times New Roman', serif" font-size="58">Hritik Kumar</text>
-<path d="M411 105 H489" stroke="#58a6ff" stroke-width="2"/>
-<text x="450" y="140" fill="#eef3fb" font-family="monospace" font-size="19">Aspiring Software Engineer</text>
-<text x="450" y="168" fill="#c5cbd3" font-family="monospace" font-size="17">Java &amp; Full Stack Developer</text>
-<text x="450" y="195" fill="#949ca4" font-family="monospace" font-size="14">Greater Noida, India</text>
-<text x="450" y="236" fill="#58a6ff" font-family="monospace" font-size="14" letter-spacing="1">● OPEN TO INTERNSHIPS</text>
+<text x="450" y="59" fill="#eef3fb" font-family="Georgia, 'Times New Roman', serif" font-size="49">Hritik Kumar</text>
+<path d="M411 78 H489" stroke="#58a6ff" stroke-width="2"/>
+<text x="450" y="106" fill="#eef3fb" font-family="monospace" font-size="19">Aspiring Software Engineer</text>
+<text x="450" y="132" fill="#c5cbd3" font-family="monospace" font-size="17">Java &amp; Full Stack Developer</text>
+<text x="450" y="157" fill="#949ca4" font-family="monospace" font-size="14">Greater Noida, India</text>
+<text x="450" y="192" fill="#58a6ff" font-family="monospace" font-size="14" letter-spacing="1">● OPEN TO INTERNSHIPS</text>
 </g>
 </svg>
