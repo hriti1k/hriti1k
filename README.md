@@ -36,39 +36,34 @@ I am passionate about building practical software solutions, solving complex pro
 ## Featured Projects
 
 <table width="100%">
-<tr><td>
+<tr>
+<td width="50%" valign="top">
 <strong>HRIVEX AI</strong><br>
 An AI-powered conversational web application with cloud API integration.<br>
 <sub>JavaScript · AI APIs · Web Development</sub><br>
 <a href="https://hrivexai.hritikkumar.site">Live Demo</a>
-</td></tr>
-</table>
-
-<table width="100%">
-<tr><td>
+</td>
+<td width="50%" valign="top">
 <strong>Campus Desk</strong><br>
 A full-stack application for managing academic and campus activities.<br>
 <sub>Full Stack · Authentication · Database</sub><br>
 <a href="https://campusdesk-oxbe.onrender.com">Live Demo</a> &nbsp;·&nbsp; <a href="https://github.com/hriti1k/campusdesk">Repository</a>
-</td></tr>
-</table>
-
-<table width="100%">
-<tr><td>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <strong>Developer Portfolio</strong><br>
 A responsive personal website showcasing projects, skills and achievements.<br>
 <sub>React · JavaScript · CSS</sub><br>
 <a href="https://hritikkumar.site">Live Demo</a>
-</td></tr>
-</table>
-
-<table width="100%">
-<tr><td>
+</td>
+<td width="50%" valign="top">
 <strong>Java &amp; DSA Practice</strong><br>
 Practice implementations of data structures, algorithms and programming solutions.<br>
 <sub>Java · DSA · Problem Solving</sub><br>
 <a href="https://github.com/hriti1k/java-dsa-practice">Repository</a>
-</td></tr>
+</td>
+</tr>
 </table>
 
 ### Academic and practice projects
