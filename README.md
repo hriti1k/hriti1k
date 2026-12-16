@@ -2,8 +2,7 @@
 
 <div align="center">
   <img width="100%" src="./animations/simple-profile-hero.svg" alt="Hritik Kumar (hriti1k) — Java and Full Stack Developer portfolio" />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58a6ff&center=true&vCenter=true&width=500&lines=Aspiring+Software+Engineer;Java+%7C+DSA+%7C+Web+Development;Open+to+Internships" alt="Developer introduction" />
-
+  <p align="center">Aspiring Software Engineer | Java &amp; Full Stack Development | Open to Internships</p>
 <p align="center">
 <a href="https://hritikkumar.site">🌐 Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/hriti1k/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:singhhritik177@gmail.com">✉ Email</a>
 </p>
@@ -91,15 +90,12 @@ Practice implementations of data structures, algorithms and programming solution
 
 ### Academic and practice projects
 
-![Animated Project Vault](./animations/project-vault.svg)
-
 <p align="center">Explore all projects on my <a href="https://hritikkumar.site">developer portfolio</a>.</p>
 
 | Project | Repository |
 | --- | --- |
 | **Library Information System** — Python, FastAPI and MySQL. | [View Project](https://github.com/hriti1k/library-information-system) |
 | **Detecting Phishing & Cyber Fraud** — educational cybersecurity and machine learning prototype. | [View Project](https://github.com/hriti1k/detecting-phishing-cyber-fraud) |
-| **Java DSA Practice** — AI-assisted algorithms practice. | [View Project](https://github.com/hriti1k/java-dsa-practice) |
 | **Python Expense Tracker** — AI-assisted Python practice. | [View Project](https://github.com/hriti1k/python-expense-tracker) |
 | **SQL Practice** — AI-assisted SQL exercises. | [View Project](https://github.com/hriti1k/sql-practice) |
 | **JavaScript Task Tracker** — AI-assisted web development practice. | [View Project](https://github.com/hriti1k/javascript-task-tracker) |
@@ -126,10 +122,6 @@ Practice implementations of data structures, algorithms and programming solution
 
 ## 🏆 Certifications & Achievements
 
-<div align="center">
-  <img src="./achievements.svg" width="100%" alt="Animated Achievements" />
-</div>
-
 ### Technical Certifications & Training
 
 | Certificate | Issuer | Date | PDF |
@@ -148,14 +140,4 @@ Practice implementations of data structures, algorithms and programming solution
 | Yuva AI for All | IndiaAI / nasscom FutureSkills Prime | Jun 2026 | [View Certificate](./certificates/yuva-ai-for-all.pdf) |
 | TechTrix’26 Participation | ITS Engineering College | Oct 2026 | [View Certificate](./certificates/techtrix-2026.pdf) |
 | MY Bharat Registration Recognition | Ministry of Youth Affairs & Sports | — | [View Certificate](./certificates/my-bharat-registration.pdf) |
-
-## Developer quote
-
-<div align="center">
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=dark" alt="Random developer quote" />
-</div>
-
-<div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:101419,50:30363d,100:326ba7&height=100&section=footer" alt="" />
-</div>
 
